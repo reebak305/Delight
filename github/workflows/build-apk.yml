@@ -1,4 +1,4 @@
-Name: Build Delight Android APK
+name: Build Delight Android APK
 
 on:
   workflow_dispatch:
@@ -42,4 +42,3 @@ jobs:
         with:
           name: Delight-Measurements-Book-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
